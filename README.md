@@ -31,24 +31,19 @@
 ### 4.	When the first part is selected then it will open in the blank space in the left side of the screen.
 ### 5.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
 
-## OUTPUT :
 
-## Support Removal Process
-![1234_1](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/772fb2a3-62b2-4654-8777-d06c89da300e)
-![1234_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/54ddd8f1-cf4e-4812-9573-129f16839b59)
-
-## UV Curing of 3D printed part
-![1234_1](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/b8aaa899-f319-4192-9dd7-126717137bfd)
-![1234_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/5fa69c3d-4e61-4226-b2ad-b0765c0cd498)
-
-## Heat Treatment of 3D printed part
-![123_1](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/22c2fbe1-2159-46bf-b6aa-d7704484aa8a)
-![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
 
 ## Output:
+<img width="1098" height="649" alt="image" src="https://github.com/user-attachments/assets/6923df3d-0bc3-4108-8dbc-5ba961a89dbb" />
+<img width="1097" height="613" alt="image" src="https://github.com/user-attachments/assets/261e7021-a8f4-44ee-81d4-309936f9a44f" />
+<img width="1103" height="612" alt="image" src="https://github.com/user-attachments/assets/f2e1d167-4c91-4973-b533-c85426a40983" />
+<img width="1090" height="607" alt="image" src="https://github.com/user-attachments/assets/f5dddac7-7cb4-4b9a-a0c3-b0a596ba128f" />
+<img width="1081" height="607" alt="image" src="https://github.com/user-attachments/assets/26a5087c-4df9-483d-9aa9-2e7fb246a4d0" />
+<img width="1083" height="631" alt="image" src="https://github.com/user-attachments/assets/8ca8dd52-3ded-4a03-a0f6-99f7cfcaecf8" />
 
-### Name:
-### Register Number:
+
+### Name:RAKESH S
+### Register Number:26018366
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
